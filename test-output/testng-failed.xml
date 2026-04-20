@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="calculation.CheckPrototype">
+        <methods>
+          <include name="prototype2concat"/>
+          <include name="afterTest"/>
+          <include name="prototype7sub"/>
+          <include name="prototype7concat"/>
+          <include name="prototype9mul"/>
+          <include name="prototype7Add"/>
+          <include name="prototype9sub"/>
+          <include name="prototype9Add"/>
+          <include name="prototype8sub"/>
+          <include name="prototype9concat"/>
+          <include name="setUp"/>
+          <include name="prototype8concat"/>
+          <include name="prototype2Add"/>
+          <include name="prototype7mul"/>
+          <include name="prototype7div"/>
+          <include name="prototype8div"/>
+          <include name="prototype9div"/>
+        </methods>
+      </class> <!-- calculation.CheckPrototype -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
